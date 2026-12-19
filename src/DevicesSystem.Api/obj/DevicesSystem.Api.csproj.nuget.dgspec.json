@@ -55,6 +55,10 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.16, )"
+            },
+            "Scalar.AspNetCore": {
+              "target": "Package",
+              "version": "[3.6.0, )"
             }
           },
           "imports": [

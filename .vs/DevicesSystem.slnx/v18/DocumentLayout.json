@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2F60011C-E20D-40C3-B1A4-E81B3D907CD3}|tests\\Devices.UnitTests\\Devices.UnitTests.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\tests\\devices.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F60011C-E20D-40C3-B1A4-E81B3D907CD3}|tests\\Devices.UnitTests\\Devices.UnitTests.csproj|solutionrelative:tests\\devices.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C8EB31E-D496-46D7-AE3F-35AE53896D62}|src\\DevicesSystem.Infrastructure\\DevicesSystem.Infrastructure.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C8EB31E-D496-46D7-AE3F-35AE53896D62}|src\\DevicesSystem.Infrastructure\\DevicesSystem.Infrastructure.csproj|solutionrelative:src\\devicessystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55D594B9-807C-4261-8CB8-E5AA72B4CDC5}|src\\DevicesSystem.Exception\\DevicesSystem.Exception.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.exception\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55D594B9-807C-4261-8CB8-E5AA72B4CDC5}|src\\DevicesSystem.Exception\\DevicesSystem.Exception.csproj|solutionrelative:src\\devicessystem.exception\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90323AE9-EEDA-4A00-8F78-BB4126ACF892}|src\\DevicesSystem.Application\\DevicesSystem.Application.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90323AE9-EEDA-4A00-8F78-BB4126ACF892}|src\\DevicesSystem.Application\\DevicesSystem.Application.csproj|solutionrelative:src\\devicessystem.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A401243-07A1-4E52-9336-2ACBFF73DF8C}|src\\DevicesSystem.Domain\\DevicesSystem.Domain.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A401243-07A1-4E52-9336-2ACBFF73DF8C}|src\\DevicesSystem.Domain\\DevicesSystem.Domain.csproj|solutionrelative:src\\devicessystem.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,70 +39,84 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UnitTest1.cs",
-              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\tests\\Devices.UnitTests\\UnitTest1.cs",
-              "RelativeDocumentMoniker": "tests\\Devices.UnitTests\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\tests\\Devices.UnitTests\\UnitTest1.cs",
-              "RelativeToolTip": "tests\\Devices.UnitTests\\UnitTest1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T08:12:04.438Z",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:33:07.562Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Infrastructure\\Class1.cs",
-              "RelativeDocumentMoniker": "src\\DevicesSystem.Infrastructure\\Class1.cs",
-              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Infrastructure\\Class1.cs",
-              "RelativeToolTip": "src\\DevicesSystem.Infrastructure\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T08:05:18.214Z",
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:30:05.642Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Exception\\Class1.cs",
-              "RelativeDocumentMoniker": "src\\DevicesSystem.Exception\\Class1.cs",
-              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Exception\\Class1.cs",
-              "RelativeToolTip": "src\\DevicesSystem.Exception\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T08:03:54.91Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Application\\Class1.cs",
-              "RelativeDocumentMoniker": "src\\DevicesSystem.Application\\Class1.cs",
-              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Application\\Class1.cs",
-              "RelativeToolTip": "src\\DevicesSystem.Application\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T08:03:12.94Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:30:10.437Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Domain\\Class1.cs",
-              "RelativeDocumentMoniker": "src\\DevicesSystem.Domain\\Class1.cs",
-              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Domain\\Class1.cs",
-              "RelativeToolTip": "src\\DevicesSystem.Domain\\Class1.cs",
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\WeatherForecast.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T07:55:57.994Z",
+              "WhenOpened": "2026-12-19T08:27:06.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Program.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:27:04.726Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:20:22.91Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

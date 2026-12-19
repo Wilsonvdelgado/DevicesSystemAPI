@@ -1,12 +1,128 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|c:\\users\\wilso\\documents\\projects\\teste\\devicessystem\\src\\devicessystem.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29C5AE-8278-44A9-A805-CD0C07E0E377}|src\\DevicesSystem.Api\\DevicesSystem.Api.csproj|solutionrelative:src\\devicessystem.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:33:07.562Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:30:05.642Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\appsettings.json",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T08:30:10.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:27:06.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Program.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:27:04.726Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\wilso\\Documents\\projects\\Teste\\DevicesSystem\\src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "src\\DevicesSystem.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:20:22.91Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
