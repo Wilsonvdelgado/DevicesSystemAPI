@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <File Path="docker-compose.yml" />
     <Project Path="src/DevicesSystem.Api/DevicesSystem.Api.csproj" Id="6c29c5ae-8278-44a9-a805-cd0c07e0e377" />
     <Project Path="src/DevicesSystem.Application/DevicesSystem.Application.csproj" Id="90323ae9-eeda-4a00-8f78-bb4126acf892" />
     <Project Path="src/DevicesSystem.Domain/DevicesSystem.Domain.csproj" Id="7a401243-07a1-4e52-9336-2acbff73df8c" />

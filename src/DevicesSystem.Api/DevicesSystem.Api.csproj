@@ -11,4 +11,10 @@
     <PackageReference Include="Scalar.AspNetCore" Version="3.6.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\DevicesSystem.Application\DevicesSystem.Application.csproj" />
+    <ProjectReference Include="..\DevicesSystem.Exception\DevicesSystem.Exception.csproj" />
+    <ProjectReference Include="..\DevicesSystem.Infrastructure\DevicesSystem.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

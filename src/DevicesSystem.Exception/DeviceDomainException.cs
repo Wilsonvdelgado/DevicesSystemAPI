@@ -10,6 +10,10 @@ namespace DevicesSystem.Exception
         }
 
         public override int StatusCode => (int) HttpStatusCode.Conflict;
-        
+
+        public override List<string> GetErrors()
+        {
+            return [Message];
+        }
     }
 }

@@ -3,9 +3,8 @@
     public abstract class DevicesSystemException(string message) : SystemException(message)
     {
         public abstract int StatusCode { get; }
-        public virtual IReadOnlyCollection<string> GetErrors()
-        {
-            return [Message];
-        }
+
+        public abstract List<string> GetErrors();
+       
     }
 }
