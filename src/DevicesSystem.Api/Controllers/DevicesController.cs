@@ -42,48 +42,35 @@ namespace DevicesSystem.Api.Controllers
             return NoContent();
         }
 
+        [HttpPatch("{id:int}")]
+        [ProducesResponseType(typeof(DeviceResponse), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status409Conflict)]
+        public async Task<IActionResult> Update([FromRoute] int id, [FromBody] UpdateDeviceRequest request)
+        {
+            var response = await _deviceService.Update(id, request);
+            return Ok(response);
+        }
 
-        /*  [HttpGet]
-          [Route("{id}")]
-          [ProducesResponseType(typeof(ResponseExpenseJson), StatusCodes.Status200OK)]
-          [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status404NotFound)]
-          public async Task<IActionResult> GetById(
-             [FromServices] IGetExpenseByIdUseCase useCase,
-             [FromRoute] long id
-             )
-          {
-              var response = await useCase.Execute(id);
-              return Ok(response);
+        [HttpGet("{id:int}")]
+        [ProducesResponseType(typeof(DeviceResponse), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status404NotFound)]
+        public async Task<IActionResult> GetById([FromRoute] int id)
+        {
+            var response = await _deviceService.GetById(id);
+            return Ok(response);
+        }
 
-          }
+        [HttpDelete("{id:int}")]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status409Conflict)]
+        public async Task<IActionResult> Delete([FromRoute] int id)
+        {
+            await _deviceService.Delete(id);
+            return NoContent();
+        }
 
-          [HttpDelete]
-          [Route("{id}")]
-          [ProducesResponseType(StatusCodes.Status204NoContent)]
-          [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status404NotFound)]
-          public async Task<IActionResult> Delete(
-             [FromServices] IDeleteExpenseUseCase useCase,
-             [FromRoute] long id
-             )
-          {
-              await useCase.Execute(id);
-              return NoContent();
-          }
-
-
-          [HttpPut]
-          [Route("{id}")]
-          [ProducesResponseType(StatusCodes.Status204NoContent)]
-          [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status400BadRequest)]
-          [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status404NotFound)]
-
-          public async Task<IActionResult> Register(
-             [FromServices] IUpdateExpenseUseCase useCase,
-             [FromRoute] long id,
-             [FromBody] RequestExpenseJson request)
-          {
-              await useCase.Execute(id, request);
-              return NoContent();
-          }*/
     }
 }

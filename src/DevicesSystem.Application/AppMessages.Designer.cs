@@ -61,6 +61,24 @@ namespace DevicesSystem.Application {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Device not found.
+        /// </summary>
+        public static string DEVICE_NOT_FOUND {
+            get {
+                return ResourceManager.GetString("DEVICE_NOT_FOUND", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Provide at least one field to update.
+        /// </summary>
+        public static string PROVIDE_AT_LEAT_ONE_FIELD {
+            get {
+                return ResourceManager.GetString("PROVIDE_AT_LEAT_ONE_FIELD", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Unknown error.
         /// </summary>
         public static string UNKNOWN_ERROR {

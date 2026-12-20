@@ -44,12 +44,17 @@ namespace DevicesSystem.Infrastructure.Repositories
 
         public async Task<Device?> GetById(long id)
         {
-            return await _context.Devices.AsNoTracking().FirstOrDefaultAsync(device => device.Id == id);
+            return await _context.Devices.FirstOrDefaultAsync(device => device.Id == id);
         }
 
         public void Update(Device device)
         {
             _context.Devices.Update(device);
+        }
+
+        public void Delete(Device device)
+        {
+            _context.Devices.Remove(device);
         }
     }
 }

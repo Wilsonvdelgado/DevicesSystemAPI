@@ -9,6 +9,7 @@ namespace DevicesSystem.Domain.Repositories
         Task<List<Device>> GetAll(string? brand, DeviceState? state);
         Task<Device?> GetById(long id);
         void Update(Device device);
+        void Delete(Device device);
 
         Task Commit();
     }
