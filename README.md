@@ -42,20 +42,22 @@ In the Development environment, OpenAPI documentation is available at `/openapi/
 
 The base route is `/Devices`.
 
-| Method   | Route           | Description                                            |
-| -------- | --------------- | ------------------------------------------------------ |
-| `POST`   | `/Devices`      | Registers a device.                                    |
+| Method   | Route           | Description                                                  |
+| -------- | --------------- | ------------------------------------------------------------ |
+| `POST`   | `/Devices`      | Registers a device.                                          |
 | `GET`    | `/Devices`      | Lists devices; accepts optional `brand` and `state` filters. |
-| `GET`    | `/Devices/{id}` | Fetches a device by ID.                                |
-| `PATCH`  | `/Devices/{id}` | Partially updates a device.                            |
-| `DELETE` | `/Devices/{id}` | Deletes a device unless it is in use.                  |
+| `GET`    | `/Devices/{id}` | Fetches a device by ID.                                      |
+| `PATCH`  | `/Devices/{id}` | Partially updates a device.                                  |
+| `DELETE` | `/Devices/{id}` | Deletes a device unless it is in use.                        |
 
 ## Project dependencies
 
-The solution is organized into layers. The API depends on the Application and Infrastructure projects to expose endpoints and access data. 
+The solution is organized into layers. The API depends on the Application and Infrastructure projects to expose endpoints and access data.
 Application contains the services and depends on Domain and the Exception project.
-Infrastructure implements SQL Server access and depends on Domain. 
+Infrastructure implements SQL Server access and depends on Domain.
 Domain contains the entities and business rules while keeping external dependencies to a minimum.
 
-The main flow is API → Application → Domain. Infrastructure provides the persistence implementations to the application 
+The main flow is API → Application → Domain. Infrastructure provides the persistence implementations to the application
 through dependency injection.
+
+An `appsettings.Development.json` file has been added to facilitate local testing. This file may contain environment-specific settings and sensitive information, so it must not be committed to version control.
