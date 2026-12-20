@@ -1,49 +1,61 @@
 # DevicesSystem API
 
-API REST para cadastro e gerenciamento de devices, construída com ASP.NET Core e SQL Server.
+A REST API for registering and managing devices, built with ASP.NET Core and SQL Server.
 
-## Tecnologias
+## Technologies
 
 - .NET 10
 - Entity Framework Core
 - SQL Server 2022
 - Docker Compose
 
-## Executar com Docker Compose
+## Run with Docker Compose
 
-Requisitos: Docker Desktop com Docker Compose.
+Prerequisites: Docker Desktop with Docker Compose.
 
-1. Configure a variável `DB_PASSWORD` no arquivo `.env` na raiz do projeto.
-2. Na raiz do projeto, execute:
+1. Set the `DB_PASSWORD` variable in the `.env` file at the project root.
+2. From the project root, run:
 
    ```bash
    docker compose up --build
    ```
 
-3. A API fica disponível em `http://localhost:8080`.
-4. Para encerrar, execute `docker compose down`.
+3. The API is available at `http://localhost:8080`.
+4. To stop the services, run `docker compose down`.
 
-O SQL Server publica a porta `1433` e persiste os dados no volume Docker `devices_sql_data`.
+SQL Server is exposed on port `1433`, and its data is persisted in the Docker volume `devices_sql_data`.
 
-## Executar a API localmente
+## Run the API locally
 
-Requisitos: .NET 10 SDK e uma instância do SQL Server acessível.
+Prerequisites: .NET 10 SDK and an accessible SQL Server instance.
 
-Configure a connection string `ConnectionStrings:connection` para o seu ambiente, preferencialmente com User Secrets ou variável de ambiente (`ConnectionStrings__connection`), sem incluir senhas no controle de versão. Em seguida, a partir da raiz:
+Configure the `ConnectionStrings:connection` connection string for your environment. Prefer User Secrets or an environment variable (`ConnectionStrings__connection`) and do not commit passwords to source control. For example, from the project root, run:
 
-A configuração de desenvolvimento disponibiliza a documentação OpenAPI em `/openapi/v1.json` e a interface Scalar em `/scalar`.
+```bash
+dotnet user-secrets set "ConnectionStrings:connection" "Server=localhost,1433;Database=DevicesDb;User Id=sa;Password=YOUR_PASSWORD;TrustServerCertificate=True;" --project src/DevicesSystem.Api
+dotnet run --project src/DevicesSystem.Api
+```
+
+In the Development environment, OpenAPI documentation is available at `/openapi/v1.json`, and the Scalar UI is available at `/scalar`.
 
 ## Endpoints
 
-A rota base é `/Devices`.
+The base route is `/Devices`.
 
-| Método   | Rota            | Descrição                                                  |
-| -------- | --------------- | ---------------------------------------------------------- |
-| `POST`   | `/Devices`      | Cadastra um device.                                        |
-| `GET`    | `/Devices`      | Lista devices; aceita filtros opcionais `brand` e `state`. |
-| `GET`    | `/Devices/{id}` | Busca um device pelo ID.                                   |
-| `PATCH`  | `/Devices/{id}` | Atualiza parcialmente um device.                           |
-| `DELETE` | `/Devices/{id}` | Exclui um device, exceto quando estiver em uso.            |
+| Method   | Route           | Description                                            |
+| -------- | --------------- | ------------------------------------------------------ |
+| `POST`   | `/Devices`      | Registers a device.                                    |
+| `GET`    | `/Devices`      | Lists devices; accepts optional `brand` and `state` filters. |
+| `GET`    | `/Devices/{id}` | Fetches a device by ID.                                |
+| `PATCH`  | `/Devices/{id}` | Partially updates a device.                            |
+| `DELETE` | `/Devices/{id}` | Deletes a device unless it is in use.                  |
 
-A solução é organizada em camadas. A API depende das camadas de Aplicação e Infraestrutura para expor os endpoints e acessar os dados. A Aplicação contém os serviços e depende do Domínio e do projeto de Exceções. A Infraestrutura implementa o acesso ao SQL Server e depende do Domínio. O Domínio concentra as entidades e regras de negócio, mantendo as dependências externas ao mínimo.
-O fluxo principal é: API → Aplicação → Domínio, enquanto a Infraestrutura fornece à Aplicação as implementações de persistência por meio de injeção de dependência.
+## Project dependencies
+
+The solution is organized into layers. The API depends on the Application and Infrastructure projects to expose endpoints and access data. 
+Application contains the services and depends on Domain and the Exception project.
+Infrastructure implements SQL Server access and depends on Domain. 
+Domain contains the entities and business rules while keeping external dependencies to a minimum.
+
+The main flow is API → Application → Domain. Infrastructure provides the persistence implementations to the application 
+through dependency injection.
