@@ -15,13 +15,14 @@ builder.Services.AddOpenApi();
 builder.Services.AddMvc(options => options.Filters.Add(typeof(ExceptionFilter)));
 // Application
 builder.Services.AddApplication();
+
+//DB_PASSWORD
 builder.Services.AddInfrastucture(builder.Configuration);
 
 
+DotNetEnv.Env.Load("../../.env");
 
 var app = builder.Build();
-
-//app.Services.InitializeDatabase();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -40,8 +41,6 @@ Task task = MigrateDatabase();
 
 
 app.Run();
-
-
 
 async Task MigrateDatabase()
 {

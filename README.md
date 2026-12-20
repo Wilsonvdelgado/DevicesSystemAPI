@@ -20,6 +20,16 @@ Prerequisites: Docker Desktop with Docker Compose.
    docker compose up --build
    ```
 
+   ```bash
+   dotnet user-secrets init --project src/DevicesSystem.Api
+   ```
+
+   set db password and execute
+
+   ```bash
+   dotnet user-secrets set "ConnectionStrings:connection" "Server=localhost,1433;Database=DevicesDb;User Id=sa;Password=STRONG_PASSWORD;TrustServerCertificate=True;" --project src/DevicesSystem.Api
+   ```
+
 3. The API is available at `http://localhost:8080`.
 4. To stop the services, run `docker compose down`.
 
@@ -59,7 +69,3 @@ Domain contains the entities and business rules while keeping external dependenc
 
 The main flow is API → Application → Domain. Infrastructure provides the persistence implementations to the application
 through dependency injection.
-
-An `appsettings.Development.json` file has been added to facilitate local testing. This file may contain environment-specific settings and sensitive information, so it must not be committed to version control.
-
-dotnet ef migrations add InitialMigration --project src/DevicesSystem.Infrastructure --startup-project src/DevicesSystem.Api

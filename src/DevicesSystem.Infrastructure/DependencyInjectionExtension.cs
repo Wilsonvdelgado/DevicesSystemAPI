@@ -12,17 +12,8 @@ namespace DevicesSystem.Infrastructure
         {
             var connectionString = configuration.GetConnectionString("connection");
             services.AddDbContext<DeviceSystemDbContext>(config => config.UseSqlServer(connectionString));
-
-
             services.AddScoped<IDeviceRepository, DeviceRepository>();
         }
-
-        //public static void InitializeDatabase(this IServiceProvider serviceProvider)
-        //{
-        //    using var scope = serviceProvider.CreateScope();
-        //    var context = scope.ServiceProvider.GetRequiredService<DeviceSystemDbContext>();
-        //    context.Database.EnsureCreated();
-        //}
     }
 }
 
