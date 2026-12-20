@@ -2,6 +2,7 @@
 using DevicesSystem.Application.DTOs.Requests;
 using DevicesSystem.Application.DTOs.Response;
 using DevicesSystem.Domain.Entities;
+using DevicesSystem.Domain.Enum;
 using DevicesSystem.Domain.Repositories;
 using DevicesSystem.Exception;
 
@@ -39,6 +40,12 @@ namespace DevicesSystem.Application.Services
                 var errorMessages = result.Errors.Select(f => f.ErrorMessage).ToList();
                 throw new ErrorOnValidationException(errorMessages);
             }
+        }
+
+        public async Task<List<DeviceResponse>> GetAll(string? brand, DeviceState? state)
+        {
+            var devices = await _deviceRepository.GetAll(brand, state);
+            return _mapper.Map<List<DeviceResponse>>(devices);
         }
     }
 }
