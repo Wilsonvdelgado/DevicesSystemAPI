@@ -15,7 +15,6 @@ namespace DevicesSystem.Api.Controllers
         public DevicesController(IDeviceService deviceService)
         {
             _deviceService = deviceService;
-
         }
 
 

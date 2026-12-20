@@ -1,6 +1,7 @@
 using DevicesSystem.Api.Filters;
 using DevicesSystem.Application;
 using DevicesSystem.Infrastructure;
+using DevicesSystem.Infrastructure.Migrations;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -20,7 +21,7 @@ builder.Services.AddInfrastucture(builder.Configuration);
 
 var app = builder.Build();
 
-app.Services.InitializeDatabase();
+//app.Services.InitializeDatabase();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -35,4 +36,15 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+Task task = MigrateDatabase();
+
+
 app.Run();
+
+
+
+async Task MigrateDatabase()
+{
+    await using var scope = app.Services.CreateAsyncScope();
+    await DataBaseMigration.MigrateDatabase(scope.ServiceProvider);
+}

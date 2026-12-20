@@ -17,12 +17,12 @@ namespace DevicesSystem.Infrastructure
             services.AddScoped<IDeviceRepository, DeviceRepository>();
         }
 
-        public static void InitializeDatabase(this IServiceProvider serviceProvider)
-        {
-            using var scope = serviceProvider.CreateScope();
-            var context = scope.ServiceProvider.GetRequiredService<DeviceSystemDbContext>();
-            context.Database.EnsureCreated();
-        }
+        //public static void InitializeDatabase(this IServiceProvider serviceProvider)
+        //{
+        //    using var scope = serviceProvider.CreateScope();
+        //    var context = scope.ServiceProvider.GetRequiredService<DeviceSystemDbContext>();
+        //    context.Database.EnsureCreated();
+        //}
     }
 }
 

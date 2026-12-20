@@ -61,3 +61,5 @@ The main flow is API → Application → Domain. Infrastructure provides the per
 through dependency injection.
 
 An `appsettings.Development.json` file has been added to facilitate local testing. This file may contain environment-specific settings and sensitive information, so it must not be committed to version control.
+
+dotnet ef migrations add InitialMigration --project src/DevicesSystem.Infrastructure --startup-project src/DevicesSystem.Api
