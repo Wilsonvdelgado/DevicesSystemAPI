@@ -19,9 +19,6 @@ builder.Services.AddApplication();
 //DB_PASSWORD
 builder.Services.AddInfrastucture(builder.Configuration);
 
-if (!builder.Environment.IsEnvironment("Testing"))
-    DotNetEnv.Env.Load("../../.env");
-
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

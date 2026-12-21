@@ -35,19 +35,6 @@ Prerequisites: Docker Desktop with Docker Compose.
 
 SQL Server is exposed on port `1433`, and its data is persisted in the Docker volume `devices_sql_data`.
 
-## Run the API locally
-
-Prerequisites: .NET 10 SDK and an accessible SQL Server instance.
-
-Configure the `ConnectionStrings:connection` connection string for your environment. Prefer User Secrets or an environment variable (`ConnectionStrings__connection`) and do not commit passwords to source control. For example, from the project root, run:
-
-```bash
-dotnet user-secrets set "ConnectionStrings:connection" "Server=localhost,1433;Database=DevicesDb;User Id=sa;Password=YOUR_PASSWORD;TrustServerCertificate=True;" --project src/DevicesSystem.Api
-dotnet run --project src/DevicesSystem.Api
-```
-
-In the Development environment, OpenAPI documentation is available at `/openapi/v1.json`, and the Scalar UI is available at `/scalar`.
-
 ## Endpoints
 
 The base route is `/Devices`.
