@@ -19,8 +19,8 @@ builder.Services.AddApplication();
 //DB_PASSWORD
 builder.Services.AddInfrastucture(builder.Configuration);
 
-
-DotNetEnv.Env.Load("../../.env");
+if (!builder.Environment.IsEnvironment("Testing"))
+    DotNetEnv.Env.Load("../../.env");
 
 var app = builder.Build();
 
@@ -37,8 +37,7 @@ app.UseAuthorization();
 
 app.MapControllers();
 
-Task task = MigrateDatabase();
-
+await MigrateDatabase();
 
 app.Run();
 

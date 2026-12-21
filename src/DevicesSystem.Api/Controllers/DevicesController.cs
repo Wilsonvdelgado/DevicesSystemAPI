@@ -29,7 +29,7 @@ namespace DevicesSystem.Api.Controllers
 
 
         [HttpGet]
-        [ProducesResponseType(typeof(ResponseError), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(List<DeviceResponse>), StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         public async Task<IActionResult> GetAllExpenses([FromQuery] string? brand, [FromQuery] DeviceState? state)
         {
